@@ -6,6 +6,8 @@
 
 A one-page HTML and CSS practice page for the Web Development Assignment 1. CodeQuest and its event details are fictional sample content.
 
+**Live website:** [View the CodeQuest webpage](https://tiwariadhyayan66-gif.github.io/261810700045_WebPage/)
+
 ## Files
 
 - `index.html` — page structure and required HTML text elements
