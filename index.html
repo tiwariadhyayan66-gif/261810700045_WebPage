@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeQuest | Sample Event Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <style>
+    footer {
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <header id="main-header">
+    <p class="eyebrow">Web Development · Sample Event Page</p>
+    <h1>CodeQuest</h1>
+    <p class="tagline">A sample coding event page for curious learners.</p>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="about-heading">
+      <p class="section-kicker">Welcome to the practice page</p>
+      <h2 id="about-heading">About the Event</h2>
+      <p>
+        Join us from <strong>Day 1<sup>st</sup> to Day 3<sup>rd</sup></strong>.
+        This sample event is open to <em>every</em> learner.
+        <i lang="hi">विद्या ददाति विनयम्</i>
+      </p>
+      <p class="practice-note"><em>This is a practice page and is <strong>not linked to any real event</strong>.</em></p>
+    </section>
+
+    <section id="events" aria-labelledby="events-heading">
+      <p class="section-kicker">Three sample activities</p>
+      <h2 id="events-heading">Events</h2>
+      <div class="event-grid">
+        <div class="event-card">
+          <span class="event-number">01</span>
+          <h3 style="color: #d75b46;">CodeSprint</h3>
+          <p>Build and share ideas with your team.</p>
+          <b>Team size: 2 learners</b>
+        </div>
+        <div class="event-card">
+          <span class="event-number">02</span>
+          <h3>H<sub>2</sub>O Rocket Launch</h3>
+          <p>Explore a water rocket in this sample event.</p>
+          <b>Team size: 2 learners</b>
+        </div>
+        <div class="event-card">
+          <span class="event-number">03</span>
+          <h3>Math Mania</h3>
+          <p>Discover patterns through a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>.</p>
+          <b>Team size: 2 learners</b>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="contact-copy">
+        <p class="section-kicker">Sample details</p>
+        <h2 id="contact-heading">Contact</h2>
+        <p>Use these sample contact details for the HTML and CSS exercise.</p>
+      </div>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>sample@example.com</span></li>
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><span>00000 00000</span></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Room 101</span></li>
+      </ul>
+    </section>
+
+    <div class="button-row">
+      <a class="button button-primary" href="#events">
+        <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
+        Explore Events
+      </a>
+      <a class="button button-secondary" href="#contact">
+        <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+        View Rounds
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    © CodeQuest — practice page by <span class="student-name">Adhyayan Tiwari</span>.
+  </footer>
+  <!-- The inline color on CodeSprint wins because inline styles have higher specificity than the external h3 rule. -->
+</body>
+</html>
